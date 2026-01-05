@@ -1,0 +1,7 @@
+{
+  "name": "AvianQuest: Real-world Bird Encyclopedia",
+  "description": "A comprehensive bird dictionary featuring detailed avian facts and high-quality photography from a professional ornithological database.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
